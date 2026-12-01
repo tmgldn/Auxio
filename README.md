@@ -1,3 +1,12 @@
+> This fork of [Auxio](https://github.com/OxygenCobalt/Auxio) adds en-GB, as this project uses
+> Weblate to manage their translations, and as such requires the maintainer to manually add en-GB
+> (unlike other languages and locales).
+> 
+> It seems they have opted not to do so, so I have added translations to this source code and built
+> it to an apk.
+
+---
+
 <p align="center"><img src="fastlane/metadata/android/en-US/images/icon.png" width="150"></p>
 <h1 align="center"><b>Auxio</b></h1>
 <h4 align="center">A simple, rational music player for Android.</h4>
