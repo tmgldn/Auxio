@@ -2,7 +2,7 @@
 > Weblate to manage their translations, and as such requires the maintainer to manually add en-GB
 > (unlike other languages and locales).
 > 
-> It seems they have opted not to do so, so I have added translations to this source code and built
+> Since they have [opted not to do so](https://github.com/OxygenCobalt/Auxio/issues/3#issuecomment-5815999424), so I have added translations to this source code and built
 > it to an apk.
 
 ---
